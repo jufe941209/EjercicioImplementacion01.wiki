@@ -2,7 +2,7 @@
 
 ### Se desarrolló una aplicación que permitirá consultar información sobre series de televisión, donde podremos consultar diferentes detalles, como por ejemplo: la plataforma en donde se encuentra, las personas que trabajan en determinada serie y los episodios que tienen.
 
-![image](https://github.com/jufe941209/EjercicioImplementacion01/assets/128336195/8a9f7598-3282-48fc-a6c7-32e2780b702a)
+![image](https://github.com/jufe941209/EjercicioImplementacion01/assets/128336195/e2d366f0-08fc-45fe-afa5-2b5c2d585a8e)
 
 ***
 
@@ -49,13 +49,17 @@
 
 ***
 
-### * Persona: Representa la persona, la cual trabaja en la serie, esta persona puede ser o un director o un actor, de los cuales podemos observar su nombre, una fotografía representativa y por último su descripción.
+### * Persona: Representa la persona, la cual trabaja en la serie, esta persona puede ser o un director o un actor, de los cuales podemos observar su nombre, una fotografía representativa, su descripción, en cuanto al actor podemos ver sus años de experiencia y en cuanto al director su edad.
 
 ### Atributos: 
 
 1. Nombre.
 2. Fotografía.
 3. Descripción
+
+### Actor: experiencia.
+### Director: edad.
+
 
 ***
 
