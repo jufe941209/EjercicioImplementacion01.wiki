@@ -1,6 +1,6 @@
 # SERIES DE TELEVISIÓN
 
-### Se desarrolló una aplicación que permita consultar información sobre series de televisión, donde podremos consultar diferentes detalles, como por ejemplo: la plataforma en donde se encuentra, las personas que trabajan en determinada serie y los episodios que tienen.
+### Se desarrolló una aplicación que permitirá consultar información sobre series de televisión, donde podremos consultar diferentes detalles, como por ejemplo: la plataforma en donde se encuentra, las personas que trabajan en determinada serie y los episodios que tienen.
 
 ![image](https://github.com/jufe941209/EjercicioImplementacion01/assets/128336195/975528ec-1ac1-4062-9581-35b385600607)
 
