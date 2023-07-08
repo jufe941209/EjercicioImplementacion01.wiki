@@ -2,7 +2,7 @@
 
 ### Se desarrolló una aplicación que permitirá consultar información sobre series de televisión, donde podremos consultar diferentes detalles, como por ejemplo: la plataforma en donde se encuentra, las personas que trabajan en determinada serie y los episodios que tienen.
 
-![image](https://github.com/jufe941209/EjercicioImplementacion01/assets/128336195/39585768-936b-444f-bc7b-1c4b21fbf73b)
+![image](https://github.com/jufe941209/EjercicioImplementacion01/assets/128336195/5641263e-b8d0-462d-9ba4-119e207969cb)
 
 ***
 
