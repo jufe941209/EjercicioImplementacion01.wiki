@@ -57,8 +57,8 @@
 2. Fotografía.
 3. Descripción
 
-> Actor: experiencia.
-> Director: edad.
+* Actor: experiencia.
+* Director: edad.
 
 
 ***
