@@ -56,3 +56,12 @@
 1. Nombre.
 2. Fotografía.
 3. Descripción
+
+***
+
+### * Categoría: Representa la categoría a la que pertenece la serie, una serie puede o no puede tener una categoría y puede también tener muchas de ellas.
+
+### Atributos: 
+
+1. Nombre.
+
