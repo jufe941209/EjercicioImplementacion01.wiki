@@ -4,6 +4,8 @@
 
 ![image](https://github.com/jufe941209/EjercicioImplementacion01/assets/128336195/5641263e-b8d0-462d-9ba4-119e207969cb)
 
+https://app.genmymodel.com/api/projects/_nbMqAB1eEe6XB7IKjUVJvw/diagrams/_nbMqAx1eEe6XB7IKjUVJvw/svg
+
 ***
 
 ## Glosario de Términos
